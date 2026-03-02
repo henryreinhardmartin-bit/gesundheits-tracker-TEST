@@ -482,7 +482,7 @@ const App: React.FC = () => {
 
   return (
     <div className="min-h-screen pb-4 bg-gray-50 text-black font-sans selection:bg-blue-200">
-      <header className="bg-blue-900 text-white pt-2 pb-10 px-2 shadow-xl border-b-2 border-black print:hidden">
+      <header className="bg-blue-900 text-white pt-2 pb-8 px-2 shadow-xl border-b-2 border-black print:hidden">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
           <h1 className="text-lg sm:text-2xl font-black italic shrink-0"><i className="fa-solid fa-heart-pulse text-red-500"></i> MED-LOG</h1>
           <div className="flex items-center gap-2 flex-grow justify-end w-full max-w-2xl">
@@ -493,7 +493,7 @@ const App: React.FC = () => {
         </div>
       </header>
 
-      <main className="max-w-5xl mx-auto px-2 space-y-4 -mt-8 relative print:mt-0">
+      <main className="max-w-5xl mx-auto px-2 space-y-4 -mt-6 relative print:mt-0">
         <style>{`
           @media print {
             body { background: white !important; padding: 0 !important; margin: 0 !important; }
